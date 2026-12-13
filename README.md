@@ -30,7 +30,7 @@ brew install bethropolis/tap/localgo
 | Cask | Description | Platform | Install |
 | ---- | ----------- | -------- | ------- |
 | [`bgrun`](https://github.com/bethropolis/bgrun) | Background process manager for development workflows | 🐧 | `brew install --cask bethropolis/tap/bgrun` |
-| [`kcd`](https://github.com/bethropolis/kcd) | Lightweight, headless implementation of the KDE Connect protocol (v8) written in Go | 🐧 | `brew install --cask bethropolis/tap/kcd` |
+| [`kcd`](https://github.com/bethropolis/kcd) | Lightweight, headless implementation of the KDE Connect protocol (v8) written in Go | 🍎 | `brew install --cask bethropolis/tap/kcd` |
 | [`localgo`](https://github.com/bethropolis/localgo) | LocalSend v2 protocol implementation. LAN file transfer CLI | 🍎 🐧 | `brew install --cask bethropolis/tap/localgo` |
 | [`podbox`](https://github.com/bethropolis/podbox) | Podman-native container environment manager | 🐧 | `brew install --cask bethropolis/tap/podbox` |
 | [`sift-cli`](https://github.com/bethropolis/sift) | LLM-friendly codebase context picker | 🍎 🐧 | `brew install --cask bethropolis/tap/sift-cli` |
